@@ -1,0 +1,7 @@
+{
+  "name": "Persian Voice Scribe",
+  "description": "A push-to-talk Persian voice typing application powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
